@@ -4,7 +4,7 @@ LearnTube is a full-stack LMS where users create courses from YouTube videos/pla
 # Learn Tube Platform
 
 🚀 Live Demo:
-https://learn-tube-platform--boinagnanagnadeep3.replit.app
+https://learn-tube-platform--boinagnanadeep3.replit.app/login
 
 ## Features
 - Course platform
